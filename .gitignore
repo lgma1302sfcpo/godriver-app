@@ -30,6 +30,21 @@ yarn-error.*
 .DS_Store
 *.pem
 
+
+# Node
+node_modules/
+.env
+.DS_Store
+
+# Logs
+logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+
 # local env files
 .env*.local
 
